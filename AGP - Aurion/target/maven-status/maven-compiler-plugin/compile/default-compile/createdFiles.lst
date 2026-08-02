@@ -1,0 +1,14 @@
+dev\aurion\watchlog\listener\ContainerMonitor.class
+dev\aurion\watchlog\listener\ContainerMonitor$Session.class
+dev\aurion\watchlog\storage\WatchlistRepository.class
+dev\aurion\watchlog\config\WatchlogConfig.class
+dev\aurion\watchlog\model\WatchEntry.class
+dev\aurion\watchlog\command\WatchCommand.class
+dev\aurion\watchlog\notify\NotificationService.class
+dev\aurion\watchlog\notify\WatchEvent.class
+dev\aurion\watchlog\config\WatchlogConfig$UnknownOwnerPolicy.class
+dev\aurion\watchlog\WatchlogPlugin.class
+dev\aurion\watchlog\listener\InventoryMonitor.class
+dev\aurion\watchlog\notify\AuditLog.class
+dev\aurion\watchlog\config\WatchlogConfig$OwnerStrategy.class
+dev\aurion\watchlog\coreprotect\CoreProtectHook.class

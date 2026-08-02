@@ -1,0 +1,35 @@
+modules:
+  inventory: true
+  containers: true
+
+inventory:
+  # Полная проверка нужна для крафта, команд выдачи и сторонних плагинов.
+  check-interval-seconds: 5
+  trigger-items:
+    - LAVA_BUCKET
+    - TNT
+    - TNT_MINECART
+    - FLINT_AND_STEEL
+  quantity-thresholds:
+    DIAMOND: 64
+    NETHERITE_INGOT: 8
+    NETHERITE_BLOCK: 2
+
+containers:
+  # LAST_DEPOSITOR: последний игрок, положивший предмет по CoreProtect.
+  # ORIGINAL_PLACER: игрок, установивший блок контейнера.
+  owner-strategy: LAST_DEPOSITOR
+  coreprotect-lookback-days: 90
+  # Если CoreProtect отсутствует или владельца установить нельзя, событие пропускается.
+  unknown-owner-policy: SKIP
+
+notifications:
+  chat: true
+  cooldown-seconds: 12
+  discord:
+    enabled: false
+    webhook-url: ""
+    username: "Watchlog"
+
+logging:
+  file: "watchlog-events.log"

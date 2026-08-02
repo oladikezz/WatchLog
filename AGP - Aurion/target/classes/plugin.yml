@@ -1,0 +1,29 @@
+name: Watchlog
+version: '1.0.0'
+main: dev.aurion.watchlog.WatchlogPlugin
+api-version: '1.21.11'
+authors: [Aurion]
+description: Наблюдение за потенциально опасными игроками
+softdepend: [CoreProtect]
+
+commands:
+  watch:
+    description: Добавить игрока в список наблюдения
+    usage: /watch <ник> [причина]
+    permission: watchlog.admin
+  unwatch:
+    description: Убрать игрока из списка наблюдения
+    usage: /unwatch <ник>
+    permission: watchlog.admin
+  watchlist:
+    description: Показать список наблюдения
+    usage: /watchlist
+    permission: watchlog.admin
+
+permissions:
+  watchlog.admin:
+    description: Управление списком наблюдения
+    default: op
+  watchlog.notify:
+    description: Получение уведомлений Watchlog
+    default: op
