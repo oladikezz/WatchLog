@@ -1,0 +1,15 @@
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.zip
+*.rar
+*.log
+
+.idea/
+*.iml
+.vscode/
+
+.DS_Store
+Thumbs.db
